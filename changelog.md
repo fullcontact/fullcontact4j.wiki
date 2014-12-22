@@ -1,3 +1,8 @@
+# 2.1.0
+ - Dependency on Apache Commons Codec for Base64, removes dependency on Sun code and allows use of library in Android
+ - CustomParams supported by CardReaderUploadRequest
+ - Fixed a bug where making a async request with no callback would throw an error
+
 # 2.0.2
  - Fixed a problem where hitting the rate limit for a full minute or more could occasionally result in a rate limit exception.
  - SMOOTH rate limiting now allows for 5 seconds of requests, and BURST allows 8.
