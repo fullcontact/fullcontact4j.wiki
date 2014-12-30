@@ -1,5 +1,6 @@
 ## 2.1.1
  - Use android-compatible version of Apache Commons (1.2)
+ - Added support for global request headers using FullContact `customHeaders` builder method
 
 # 2.1.0
  - Dependency on Apache Commons Codec for Base64, removes dependency on Sun code and allows use of library in Android
