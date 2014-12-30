@@ -1,3 +1,6 @@
+## 2.1.2
+ - Card Reader Upload Request supports webhookId, webhookBody
+
 ## 2.1.1
  - Use android-compatible version of Apache Commons (1.2)
  - Added support for global request headers using FullContact `customHeaders` builder method
