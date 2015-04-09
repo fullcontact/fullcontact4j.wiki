@@ -1,3 +1,6 @@
+## 2.2.0
+ - Support for Company API Requests (https://www.fullcontact.com/developer/docs/company/)
+
 ## 2.1.3
  - Fixes [#20](https://github.com/fullcontact/fullcontact4j/issues/20), where account stats request for January - September would return an error
 
