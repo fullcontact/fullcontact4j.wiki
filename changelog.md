@@ -1,3 +1,6 @@
+## 2.2.1
+ - CompanyCategory is visibile/accessible
+
 ## 2.2.0
  - Support for Company API Requests (https://www.fullcontact.com/developer/docs/company/)
 
