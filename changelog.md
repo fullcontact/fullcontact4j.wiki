@@ -1,3 +1,6 @@
+## 2.4.0
+ - Key People support for Company API
+
 ## 2.2.1
  - CompanyCategory is visibile/accessible
 
