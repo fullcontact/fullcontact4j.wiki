@@ -1,3 +1,9 @@
+## 2.5.0
+ - All request builders now support `customParam`, for supplying custom/bleeding edge parameters
+ - RateLimitPolicy has been replaced with RateLimitConfig, for more generally supplying rate limiting behavior to the client. 
+ - All fields/behavior have been renamed to match `RateLimitConfig` -- changing any references of `RateLimitPolicy` to `RateLimitConfig` should preserve behavior and allow compilation.
+ - KeyPerson now has `toPersonRequestOrNull` for easy lookup of a key person's Person API profile
+
 ## 2.4.0
  - Key People support for Company API
 
