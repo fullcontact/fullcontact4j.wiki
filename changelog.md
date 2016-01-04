@@ -1,3 +1,6 @@
+## 2.5.1
+ - Card Reader "View Card" request now properly passes through Access Token
+
 ## 2.5.0
  - All request builders now support `customParam`, for supplying custom/bleeding edge parameters
  - RateLimitPolicy has been replaced with RateLimitConfig, for more generally supplying rate limiting behavior to the client. 
