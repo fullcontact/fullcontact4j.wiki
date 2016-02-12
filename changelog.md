@@ -1,3 +1,6 @@
+## 3.0.0
+ - Removed Facebook Username and ID lookup, as it is no longer supported through Person API. If this is an issue for you, please contact support@fullcontact.com.
+
 ## 2.5.1
  - Card Reader "View Card" request now properly passes through Access Token
 
