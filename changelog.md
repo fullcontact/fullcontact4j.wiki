@@ -1,3 +1,7 @@
+## 3.2.0
+ - Added a new RateLimitConfig.DISABLED, which does no rate limiting
+ - Added the ability to get rate limit headers information from FCResponses and FullContactExceptions (getRateLimitsOrNull())
+
 ## 3.1.0
  - Added ability to query Person API by SHA256
 
