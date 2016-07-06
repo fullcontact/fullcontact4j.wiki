@@ -1,3 +1,6 @@
+## 3.2.1
+ - The FC4J Rate Limiter now only applies to Person API. Open an issue if this is a problem for you.
+
 ## 3.2.0
  - Added a new RateLimitConfig.DISABLED, which does no rate limiting
  - Added the ability to get rate limit headers information from FCResponses and FullContactExceptions (getRateLimitsOrNull())
