@@ -1,5 +1,6 @@
 ## 3.3.0
  - Support for the Email Verification API
+
 ## 3.2.1
  - The FC4J Rate Limiter now only applies to Person API. Open an issue if this is a problem for you.
 
