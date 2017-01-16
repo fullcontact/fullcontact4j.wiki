@@ -1,3 +1,6 @@
+## 3.3.2
+ - Support for MacroMeasures in Person API
+
 ## 3.3.0
  - Support for the Email Verification API
 
