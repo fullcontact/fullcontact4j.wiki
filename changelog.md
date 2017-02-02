@@ -1,3 +1,6 @@
+## 3.3.3
+ - Remove some errant references to Java 7 classes, restoring Java 6 compatability
+
 ## 3.3.2
  - Support for MacroMeasures in Person API
 
