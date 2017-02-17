@@ -1,3 +1,8 @@
+## 4.0.0
+ - Fix https://github.com/fullcontact/fullcontact4j/issues/38
+ - upgrade to OkHttp 2.3.0
+ - upgrade to Java 7
+
 ## 3.3.3
  - Remove some errant references to Java 7 classes, restoring Java 6 compatability
 
