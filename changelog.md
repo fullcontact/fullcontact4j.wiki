@@ -1,3 +1,7 @@
+## 5.0.0
+ - Although this is a major version upgrade, this version upgrade should be transparent to all users except those who provide their own OkHttpClient. But even in that case, the upgrade from OkHttp 2 clients to 3 should be a relatively small amount of effort. See https://github.com/square/okhttp/blob/master/CHANGELOG.md
+ - Added ability to specify rate limiting ExecutorService in client builder
+
 ## 4.0.0
  - Fix https://github.com/fullcontact/fullcontact4j/issues/38
  - upgrade to OkHttp 2.3.0
