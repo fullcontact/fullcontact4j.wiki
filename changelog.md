@@ -1,3 +1,6 @@
+## 5.3.0
+ - Support specifying Retrofit's `httpExecutor` from the client builder
+
 ## 5.0.0
  - Although this is a major version upgrade, this version upgrade should be transparent to all users except those who provide their own OkHttpClient. But even in that case, the upgrade from OkHttp 2 clients to 3 should be a relatively small amount of effort. See https://github.com/square/okhttp/blob/master/CHANGELOG.md
  - Added ability to specify rate limiting ExecutorService in client builder
