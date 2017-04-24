@@ -1,3 +1,6 @@
+## 5.3.1
+ - Fixed a bug where FC4J failed to auto-discover higher limits for the specified keys based on rate limit headers.
+
 ## 5.3.0
  - Support specifying Retrofit's `httpExecutor` from the client builder
 
