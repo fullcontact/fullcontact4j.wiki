@@ -1,3 +1,6 @@
+## 5.4.0
+ - Card upload for card reader uses InputStream all the way through to avoid buffering the data in memory
+
 ## 5.3.1
  - Fixed a bug where FC4J failed to auto-discover higher limits for the specified keys based on rate limit headers.
 
