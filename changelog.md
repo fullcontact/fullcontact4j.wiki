@@ -1,3 +1,9 @@
+## 5.5.0
+ - Added support for Company API industries
+
+## 5.4.1
+ - Fixed serialization bug of `Organization`s
+
 ## 5.4.0
  - Card upload for card reader uses InputStream all the way through to avoid buffering the data in memory
 
